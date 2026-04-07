@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RevitAddIns>
+	<AddIn Type="Application">
+		<AddInId>dc2e57e8-379a-4bc7-8a56-fd2582791514</AddInId>
+		<Name>rvtCreateColumnSheet</Name>
+		<Assembly>rvtCreateColumnSheet/rvtCreateColumnSheet.dll</Assembly>
+		<FullClassName>rvtCreateColumnSheet.rvtCreateColumnSheetApp</FullClassName>
+		<VendorId>Kamentsev</VendorId>
+		<VendorDescription>BIM/Kamentsev</VendorDescription>
+		<Version>1.0</Version>
+	</AddIn>
+</RevitAddIns>
